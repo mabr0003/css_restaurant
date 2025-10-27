@@ -1,0 +1,73 @@
+@import "variables.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  > header {
+    > h1 {
+      color: var(--colorAction);
+      background-color: var(--colorBgSecondary);
+      padding: 0.5rem 1rem;
+    }
+
+    > nav {
+      text-align: center;
+      background-color: var(--colorPrimary);
+      padding: 0.5rem 1rem;
+
+      > ul li {
+        border-bottom: 1px solid var(--colorAction);
+        padding: 0.5rem 0;
+
+        &:last-child {
+          border-bottom: none;
+        }
+
+        > a {
+          text-decoration: none;
+          color: var(--colorAction);
+
+          &.selected {
+            color: var(--colorSecondary);
+          }
+        }
+      }
+
+      @media (width > 479px) {
+        > ul {
+          display: flex;
+          gap: 1rem;
+
+          & > li {
+            border-bottom: none;
+          }
+        }
+      }
+    }
+  }
+
+  main {
+    padding: 0.5rem 1rem;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  footer {
+    background-color: var(--colorPrimary);
+    color: var(--colorAction);
+    text-align: center;
+    padding: 0.5rem;
+  }
+}

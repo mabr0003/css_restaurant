@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EK Restaurant - Contact</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <header>
+        <h1>Restaurant EK</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="menu.htm">Menu</a></li>
+                <li><a href="contact.htm" class="selected">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <img src="img/map.jpg" alt="map showing location of EK Restaurant">
+            <address>
+                <div>
+                    <p>Guldbergsgade 29N</p>
+                    <p>2200 Copenhagen</p>
+                </div>
+                <p>Phone no.: <a href="tel:20825370">20 82 53 70</a></p>
+                <p>E-mail: <a href="mailto:info@restaurantek.dk">info@restaurantek.dk</a></p>
+            </address>
+        </section>
+        <section>
+            <form action="mailto:info@restaurantek.dk" method="POST">
+                <fieldset>
+                    <legend>Contact form</legend>
+                    <div>
+                        <label for="txtFullName">Full name</label>
+                        <input type="text" id="txtFullName" required>
+                    </div>
+                    <div>
+                        <label for="txtPhoneNumber">Phone number</label>
+                        <input type="tel" id="txtPhoneNumber" pattern="\d{8}">
+                    </div>
+                    <div>
+                        <label for="txtEmail">E-mail</label>
+                        <input type="email" id="txtEmail" required>
+                    </div>
+                    <div id="persons">
+                        <label for="numPersons">Persons</label>
+                        <input type="number" id="numPersons" required>
+                    </div>
+                    <div id="date">
+                        <label for="dateTimeLocal">Date and time</label>
+                        <input type="datetime-local" id="dateTimeLocal" required>
+                    </div>
+                    <div id="furtherinfo">
+                        <label for="txtInfo">Further information</label>
+                        <textarea id="txtInfo"></textarea>
+                    </div>
+                    <div id="send">
+                        <button type="submit">Send</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2021-2025 EK Development</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+@import "styles.css";
+
+section {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+
+  ul {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 0.5rem;
+    color: var(--colorSecondary);
+    text-indent: 0.5rem;
+    margin-top: 0.5rem;
+  }
+}
+
+section > blockquote {
+  background-color: var(--colorBgThird);
+  padding: 1rem;
+  border-radius: 1rem;
+
+  & p:last-child {
+    text-indent: 1rem;
+  }
+}
+
+main > section:first-child {
+  @media (width > 720px) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    & > img {
+      order: 1;
+    }
+  }
+}

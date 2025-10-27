@@ -1,0 +1,60 @@
+@import "styles.css";
+
+section {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem;
+
+  > article {
+    background-color: var(--colorBgSecondary);
+    padding: 1rem;
+    border-radius: 1rem;
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+
+      h2 {
+        text-align: center;
+
+        @media (width > 600px) {
+          text-align: left;
+        }
+      }
+
+      p.price {
+        background-color: var(--colorSecondary);
+        padding: 0.5rem 1rem;
+        border: thick solid var(--colorPrimary);
+        border-radius: 0.5rem;
+        color: var(--colorPrice);
+        align-self: start;
+        justify-self: start;
+      }
+    }
+
+    @media (width > 600px) {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+
+      > * {
+        grid-column: 1 / 2;
+      }
+
+      > img {
+        grid-column: 2 / 3;
+        order: 1;
+      }
+    }
+    @media (width > 869px) {
+      grid-template-columns: 2fr 1fr;
+    }
+  }
+
+  @media (width > 1100px) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
